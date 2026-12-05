@@ -1,0 +1,49 @@
+# Vagrant machine state (includes per-VM private keys)
+.vagrant/
+
+# VM images and disks
+*.box
+*.ova
+*.vdi
+*.vmdk
+
+# Keys, certificates, passwords, secrets
+*.pem
+*.key
+.env
+.env.*
+wazuh-passwords.txt
+wazuh_ssh_cfg
+wazuh-install-files.tar
+
+# pfSense config backups (password hashes and possibly keys)
+config-*.xml
+
+# Backups and archives (e.g. your Shuffle DB backup)
+*.tgz
+*.tar
+*.tar.gz
+*.zip
+
+# Logs
+*.log
+# Packet captures and event exports
+*.pcap
+*.pcapng
+*.evtx
+eve.json
+
+# Wazuh agent keys (*.key does not match this)
+client.keys
+
+# SSH keys, Windows certificates, web passwords
+id_rsa*
+id_ed25519*
+*.pfx
+*.p12
+.htpasswd
+
+# AD database and shell history
+ntds.dit
+.bash_history
+!.env.example

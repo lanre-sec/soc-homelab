@@ -1,0 +1,1 @@
+alert icmp 10.0.2.50 any -> 10.0.2.4 any (msg:"LAB TEST ICMP Kali to WAN"; itype:8; sid:1000001; rev:2;)
