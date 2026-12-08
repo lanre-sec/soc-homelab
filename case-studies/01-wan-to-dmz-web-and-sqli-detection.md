@@ -10,7 +10,7 @@ Validate outside-in HTTP reachability, network segmentation, and detection telem
 
 ![Attacker Full Web Path HTTP 200 via pfSense WAN](../screenshots/kali-full-web-path-200.png)
 
-![Nginx Reverse Proxy Local and DMZ HTTP 200](../screenshots/nginx-reverse-proxy-200.png)
+![Juice Shop DOCKER-USER Firewall Rule Blocking Direct Access](../screenshots/juice-docker-user-drop.png)
 
 ### Suricata WAN Alerts
 - `Suricata` running in IDS mode (`Blocking Mode: DISABLED`) on `WAN` (`em0`) generated alerts for both custom testing (`SID 1000001`: `LAB TEST ICMP on WAN`) and external reconnaissance (`SID 2009358`: `ET SCAN Nmap Scripting Engine User-Agent Detected` from `10.0.2.50` targeting `10.0.2.4:80`).
@@ -22,7 +22,7 @@ Validate outside-in HTTP reachability, network segmentation, and detection telem
 ### ModSecurity SQLi Detection
 - Sending `id=1' OR '1'='1` from `attacker-box` to `http://10.0.2.4/` using URL encoding returned `HTTP/1.1 200` in `DetectionOnly` mode and recorded detections in `/var/log/modsec_audit.log`, including rule `942100` (*SQL Injection Attack Detected via libinjection*), rule `920350`, and rule `949110` (inbound anomaly score `8`).
 
-![Attacker SQLi Probe Returning HTTP 200](../screenshots/kali-sqli-test.jpg)
+![Attacker SQLi Probe Returning HTTP 200](../screenshots/kali-sqli-test.png)
 
 ![ModSecurity Audit Log Triggering Rule 942100 and Score 8](../screenshots/modsecurity-sqli-942100.png)
 
